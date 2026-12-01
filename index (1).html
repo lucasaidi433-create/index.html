@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="fr"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Moduloc — Votre stand, clé en main</title>
+<style>
+:root{box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);--bg:#fff;--fg:#14213d;--mut:#5b6678;--card:#f3f6fb;--line:#dde4ee;--navy:#14295a;--y:#ffe600;color-scheme:light}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0d1526;--fg:#eef2fa;--mut:#a3afc4;--card:#16223c;--line:#26365a;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#0d1526;--fg:#eef2fa;--mut:#a3afc4;--card:#16223c;--line:#26365a;color-scheme:dark}
+html{scroll-behavior:smooth;scroll-padding-top:70px}
+*{box-sizing:border-box}
+body{margin:0;font:16px/1.55 Calibri,Arial,sans-serif;background:var(--bg);color:var(--fg)}
+a{color:inherit;text-decoration:none}
+.w{max-width:1080px;margin:auto;padding:0 20px}
+header{position:sticky;top:env(safe-area-inset-top,0px);z-index:5;background:var(--navy);color:#fff}
+header .w{display:flex;align-items:center;justify-content:space-between;height:60px}
+.logo{font-weight:800;letter-spacing:.12em}.logo b{color:var(--y)}
+nav{display:flex;gap:18px;align-items:center;font-size:14px;overflow-x:auto}
+nav a{white-space:nowrap;opacity:.9}
+.btn{display:inline-block;background:var(--y);color:#14213d;font-weight:700;padding:12px 22px;border-radius:8px;border:0;font-size:15px;cursor:pointer}
+.btn.o{background:transparent;color:#fff;border:2px solid #fff}
+.hero{background:var(--navy);color:#fff;padding:72px 0 64px}
+.hero h1{font-size:clamp(34px,6vw,56px);line-height:1.08;margin:0 0 14px;font-family:Cambria,Georgia,serif}
+.hero h1 em{color:var(--y);font-style:normal}
+.hero p{max-width:560px;font-size:18px;opacity:.92}
+.chips{display:flex;flex-wrap:wrap;gap:10px;margin:22px 0 28px}
+.chips span{border:1px solid #ffffff55;border-radius:99px;padding:5px 14px;font-size:13px}
+section{padding:60px 0}
+h2{font:700 30px Cambria,Georgia,serif;margin:0 0 6px}
+.sub{color:var(--mut);margin:0 0 28px}
+.g3{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:24px}
+.pk.f{border:2px solid var(--y);box-shadow:0 8px 24px #0002}
+.tag{font-size:12px;font-weight:700;letter-spacing:.1em;color:var(--mut)}
+.pr{font-size:34px;font-weight:800;margin:6px 0}.pr small{font-size:14px;font-weight:400;color:var(--mut)}
+.pk ul{padding-left:18px;margin:12px 0 0}.pk li{margin:4px 0}
+.ph{height:120px;border-radius:10px;background:var(--navy);position:relative;margin-bottom:12px;overflow:hidden}
+.ph:before{content:"";position:absolute;left:18%;right:18%;bottom:0;height:56%;border:3px solid var(--y);border-bottom:0}
+.ph:after{content:"";position:absolute;left:34%;width:32%;bottom:0;height:28%;background:#ffffff33}
+.alt{background:var(--card)}
+form{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px}
+label{font-size:13px;font-weight:700;display:block;margin-bottom:4px}
+input,select{width:100%;padding:11px;border:1px solid var(--line);border-radius:8px;background:var(--bg);color:var(--fg);font:inherit}
+.full{grid-column:1/-1}
+.est{background:var(--navy);color:#fff;border-radius:12px;padding:18px 22px;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px}
+.est b{font-size:30px;color:var(--y)}
+.ck label{display:inline-flex;gap:6px;align-items:center;font-weight:400;margin:0 16px 6px 0}.ck input{width:auto}
+footer{background:var(--navy);color:#cfd8ea;padding:28px 0;font-size:13px}
+#ok{display:none;color:#1a7f4b;font-weight:700}
+</style></head><body>
+<header><div class="w"><a class="logo" href="#accueil">MODU<b>LOC</b></a>
+<nav><a href="#packs">Nos packs</a><a href="#realisations">Réalisations</a><a href="#apropos">À propos</a><a class="btn" href="#devis" style="padding:8px 16px">Devis en ligne</a></nav></div></header>
+
+<div class="hero" id="accueil"><div class="w">
+<h1>Votre stand, <em>clé en main.</em></h1>
+<p>Location, livraison, montage et démontage de matériel pour salons et foires. Un seul interlocuteur, un budget lisible, zéro logistique à gérer.</p>
+<div class="chips"><span>Devis sous 24 h</span><span>Île-de-France</span><span>Montage &amp; démontage inclus</span><span>Matériel réemployé</span></div>
+<a class="btn" href="#devis">Demander un devis</a> &nbsp; <a class="btn o" href="#packs">Voir les packs</a></div></div>
+
+<section id="packs"><div class="w"><h2>Nos packs</h2>
+<p class="sub">Trois niveaux de service, par événement de 3 à 4 jours, hors emplacement du salon. Prix indicatifs de lancement.</p>
+<div class="g3">
+<div class="card pk"><div class="tag">ESSENTIEL · 9 M²</div><div class="pr">990 € <small>HT</small></div><ul><li>Structure modulaire de base</li><li>Comptoir d’accueil</li><li>2 assises + 1 table</li><li>Livraison locale et montage standard</li></ul></div>
+<div class="card pk f"><div class="tag">CONFORT · 12 M² — LE PLUS CHOISI</div><div class="pr">1 490 € <small>HT</small></div><ul><li>Éléments Essentiel</li><li>Mobilier de réunion complémentaire</li><li>Éclairage et signalétique simple</li><li>Montage + démontage</li></ul></div>
+<div class="card pk"><div class="tag">SIGNATURE · 18 M²</div><div class="pr">2 190 € <small>HT</small></div><ul><li>Éléments Confort</li><li>Personnalisation visuelle renforcée</li><li>Écran ou vitrine selon disponibilité</li><li>Assistance prioritaire</li></ul></div>
+</div></div></section>
+
+<section id="realisations" class="alt"><div class="w"><h2>Réalisations</h2>
+<p class="sub">Les premières locations pilotes sont en préparation : photos réelles et retours clients publiés après chaque événement.</p>
+<div class="g3">
+<div class="card"><div class="ph"></div><b>Pilote n° 1 — TPE régionale</b><br><span class="sub">Pack Essentiel · à venir</span></div>
+<div class="card"><div class="ph"></div><b>Pilote n° 2 — PME</b><br><span class="sub">Pack Confort · à venir</span></div>
+<div class="card"><div class="ph"></div><b>Pilote n° 3 — lancement produit</b><br><span class="sub">Pack Signature · à venir</span></div>
+</div></div></section>
+
+<section id="apropos"><div class="w"><h2>À propos</h2>
+<p class="sub">Moduloc simplifie la participation aux salons : vous exposez, nous gérons le reste.</p>
+<div class="g3">
+<div class="card"><b>Simplicité</b><p>Un brief, un devis lisible, un interlocuteur unique du premier appel à la reprise du matériel.</p></div>
+<div class="card"><b>Ponctualité</b><p>Livraison et montage dans les créneaux imposés par l’organisateur, assistance prioritaire en option.</p></div>
+<div class="card"><b>Réemploi</b><p>Un matériel modulaire réutilisé de salon en salon : moins de déchets, des prix plus justes.</p></div>
+</div></div></section>
+
+<section id="devis" class="alt"><div class="w"><h2>Devis en ligne</h2>
+<p class="sub">Estimation indicative immédiate ; devis ferme sous 24 h ouvrées.</p>
+<form id="f" onsubmit="return false">
+<div><label for="n">Nom / société</label><input id="n" placeholder="Votre société"></div>
+<div><label for="m">E-mail</label><input id="m" type="email" placeholder="contact@societe.fr"></div>
+<div><label for="s">Salon et lieu</label><input id="s" placeholder="Ex. salon, ville"></div>
+<div><label for="d">Date de l’événement</label><input id="d" type="date"></div>
+<div><label for="p">Pack</label><select id="p"><option value="990">Essentiel — 9 m²</option><option value="1490" selected>Confort — 12 m²</option><option value="2190">Signature — 18 m²</option></select></div>
+<div><label for="z">Zone de livraison</label><select id="z"><option value="0">Île-de-France</option><option value="180">Hors zone (+180 €)</option></select></div>
+<div class="full ck"><label style="display:block">Options</label>
+<label><input type="checkbox" value="120"> Écran (+120 €)</label><label><input type="checkbox" value="60"> Plantes (+60 €)</label><label><input type="checkbox" value="90"> Stockage entre deux salons (+90 €)</label><label><input type="checkbox" value="150"> Intervention express (+150 €)</label></div>
+<div class="full est"><span>Estimation indicative HT<br><small>hors emplacement et prestations spécifiques</small></span><b id="t">1 490 €</b></div>
+<div class="full"><button class="btn" id="b">Envoyer ma demande</button> <span id="ok">Merci ! Version de démonstration : aucune donnée n’est envoyée.</span></div>
+</form></div></section>
+
+<footer><div class="w">© 2026 Moduloc · Mentions légales · Politique de confidentialité (RGPD) — à compléter avant mise en ligne · Maquette fonctionnelle du dossier de projet.</div></footer>
+<script>
+const f=document.getElementById('f'),t=document.getElementById('t');
+function calc(){let v=+f.p.value+ +f.z.value;f.querySelectorAll('input[type=checkbox]:checked').forEach(c=>v+= +c.value);t.textContent=v.toLocaleString('fr-FR')+' €'}
+f.addEventListener('input',calc);calc();
+document.getElementById('b').onclick=()=>{document.getElementById('ok').style.display='inline'};
+</script></body></html>
